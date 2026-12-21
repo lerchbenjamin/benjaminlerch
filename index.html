@@ -10,6 +10,14 @@
   <title>Benjamin Lerch — Economist</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
   <link rel="stylesheet" href="styles.css" />
+<style>
+    #policy [hidden]{display:none!important}
+    #policy-language{display:flex;flex-wrap:wrap;align-items:center;gap:.25rem .45rem;margin:1rem 0 1.6rem}
+    #policy-language button{font:inherit;font-size:.92rem;color:inherit;background:none;border:1px solid transparent;border-radius:1.5rem;padding:.45rem .8rem;cursor:pointer}
+    #policy-language button:hover{border-color:currentColor}
+    #policy-language button[aria-pressed=true]{background:#234d49;color:white}
+    #policy-language output{font-size:.85rem;opacity:.78;margin-left:auto}
+  </style>
 </head>
 
 <body>
@@ -312,6 +320,15 @@
         </p>
 
 
+        <div id="policy-language" role="group" aria-label="Filter policy publications by language" hidden>
+          <button type="button" value="all">All</button>
+          <button type="button" value="en">English</button>
+          <button type="button" value="de">Deutsch</button>
+          <button type="button" value="fr">Français</button>
+          <button type="button" value="it">Italiano</button>
+          <output aria-live="polite"></output>
+        </div>
+
         <!-- ENERGY AND CLIMATE -->
         <div class="policy-area" id="energy-climate">
 
@@ -321,7 +338,7 @@
 
           <div class="publication-list policy-list">
 
-            <article class="publication">
+            <article class="publication" data-language="en">
               <div class="year">2026</div>
               <div>
                 <h4>
@@ -347,7 +364,7 @@
               </div>
             </article>
             
-            <article class="publication">
+            <article class="publication" data-language="it">
               <div class="year">2025</div>
               <div>
                 <h4>
@@ -365,7 +382,7 @@
               </div>
             </article>
 
-            <article class="publication">
+            <article class="publication" data-language="en">
               <div class="year">2025</div>
               <div>
                 <h4>
@@ -399,7 +416,7 @@
               </div>
             </article>
 
-            <article class="publication">
+            <article class="publication" data-language="it">
               <div class="year">2025</div>
               <div>
                 <h4>
@@ -417,7 +434,7 @@
               </div>
             </article>
 
-            <article class="publication">
+            <article class="publication" data-language="de">
               <div class="year">2024</div>
               <div>
                 <h4>
@@ -429,6 +446,7 @@
                     Belastet die Klimapolitik die öffentlichen Finanzen?
                   </a>
                 </h4>
+                <template data-edition="fr" data-source="La Vie économique"><a href="https://dievolkswirtschaft.ch/fr/2024/06/politique-climatique-quel-impact-pour-les-finances-publiques/" target="_blank" rel="noreferrer">Politique climatique: quel impact pour les finances publiques?</a></template>
                 <p>
                   <em>Die Volkswirtschaft</em> · 25 June 2024 ·
                   with Thomas Brändle, Martin Baur and Roman Elbel
@@ -448,7 +466,7 @@
           </h3>
 
           <div class="publication-list policy-list">
-      <article class="publication">
+      <article class="publication" data-language="de">
               <div class="year">2026</div>
               <div>
                 <h4>
@@ -460,13 +478,14 @@
                     Tiefe Geburtenrate: Was sind die Folgen für die Volkswirtschaft?
                   </a>
                 </h4>
+                <template data-edition="fr" data-source="La Vie économique"><a href="https://dievolkswirtschaft.ch/fr/2026/12/les-consequences-dun-faible-taux-de-natalite-pour-leconomie/" target="_blank" rel="noreferrer">Les conséquences d’un faible taux de natalité pour l’économie</a></template>
                 <p>
                   <em>Die Volkswirtschaft</em> · 1 December 2026 ·
                   with Thomas Brändle and Martin Baur
                 </p>
               </div>
             </article>
-            <article class="publication">
+            <article class="publication" data-language="de">
               <div class="year">2026</div>
               <div>
                 <h4>
@@ -478,6 +497,7 @@
                     Niedrige Geburtenraten: Kann die Familienpolitik gegensteuern?
                   </a>
                 </h4>
+                <template data-edition="fr" data-source="Sécurité sociale CHSS"><a href="https://sozialesicherheit.ch/fr/faible-natalite-le-role-de-la-politique-familiale/" target="_blank" rel="noreferrer">Faible natalité : le rôle de la politique familiale</a></template>
                 <p>
                   <em>Soziale Sicherheit CHSS</em> · 8 October 2026 ·
                   with Thomas Brändle and Martin Baur
@@ -485,7 +505,7 @@
               </div>
             </article>
             
-            <article class="publication">
+            <article class="publication" data-language="en">
               <div class="year">2026</div>
               <div>
                 <h4>
@@ -497,6 +517,8 @@
                     Low fertility rates: A fiscal policy perspective
                   </a>
                 </h4>
+                <template data-edition="de" data-source="Working Paper der EFV Nr. 30"><a href="https://www.efv.admin.ch/dam/de/sd-web/gDoHRDnIXySm/EFV-WP30-2026-Geburtenraten-und-Finanzpolitik.pdf" target="_blank" rel="noreferrer">Niedrige Geburtenraten: Eine finanzpolitische Einordnung Benjamin Lerch Thomas Brändle Martin Baur</a></template>
+                <template data-edition="fr" data-source="Working Paper de l’AFF n° 30"><a href="https://www.efv.admin.ch/dam/fr/sd-web/gDoHRDnIXySm/AFF-WP30-2026-Taux-de-natalit%C3%A9-politique-budg%C3%A9taire.pdf" target="_blank" rel="noreferrer">Faibles taux de natalité : Une perspective de politique budgétaire Benjamin Lerch Thomas Brändle Martin Baur</a></template>
                 <p>
                   <em>Federal Finance Administration Working Paper No. 30</em>
                   · September 2026 · with Thomas Brändle and Martin Baur
@@ -513,7 +535,7 @@
               </div>
             </article>
 
-            <article class="publication">
+            <article class="publication" data-language="de">
               <div class="year">2026</div>
               <div>
                 <h4>
@@ -525,6 +547,7 @@
                     Gesundheitsausgaben steigen: Reformbedarf bis 2060
                   </a>
                 </h4>
+                <template data-edition="fr" data-source="Sécurité sociale CHSS"><a href="https://sozialesicherheit.ch/fr/augmentation-des-depenses-de-sante-des-reformes-indispensables-dici-2060/" target="_blank" rel="noreferrer">Augmentation des dépenses de santé : des réformes indispensables d’ici 2060</a></template>
                 <p>
                   <em>Soziale Sicherheit CHSS</em> · 5 May 2026 ·
                   with Carsten Colombier and Thomas Brändle
@@ -532,7 +555,7 @@
               </div>
             </article>
 
-            <article class="publication">
+            <article class="publication" data-language="en">
               <div class="year">2026</div>
               <div>
                 <h4>
@@ -544,6 +567,8 @@
                     Healthcare Expenditure Projections for Switzerland up to 2060: Ageing and Reforms
                   </a>
                 </h4>
+                <template data-edition="de" data-source="Working Paper der EFV Nr. 29"><a href="https://www.efv.admin.ch/dam/de/sd-web/zGrVvacnbzsS/EFV%20(2026)%20Ausgabenprojektionen%20Gesundheitswesen%202060%20WP%20Nr%2029.pdf" target="_blank" rel="noreferrer">Ausgabenprojektionen für das Gesundheitswesen bis 2060: Alterung und Reformen Carsten Colombier Benjamin Lerch Thomas Brändle</a></template>
+                <template data-edition="fr" data-source="Working Paper de l’AFF n° 29"><a href="https://www.efv.admin.ch/dam/fr/sd-web/zGrVvacnbzsS/AFF%20(2026)%20Projections%20des%20d%C3%A9penses%20de%20sant%C3%A9%202060%20WP%20Nr%2029.pdf" target="_blank" rel="noreferrer">Projections sur l’évolution des dépenses de santé jusqu’en 2060 : vieillissement de la population et réformes Carsten Colombier Benjamin Lerch Thomas Brändle</a></template>
                 <p>
                   <em>Federal Finance Administration Working Paper No. 29</em>
                   · March 2026 · with Thomas Brändle and Carsten Colombier
@@ -551,7 +576,7 @@
               </div>
             </article>
 
-            <article class="publication">
+            <article class="publication" data-language="de">
               <div class="year">2025</div>
               <div>
                 <h4>
@@ -563,6 +588,7 @@
                     Warum die Gesundheitsausgaben steigen
                   </a>
                 </h4>
+                <template data-edition="fr" data-source="La Vie économique"><a href="https://dievolkswirtschaft.ch/fr/2025/09/comprendre-laugmentation-des-couts-de-la-sante/" target="_blank" rel="noreferrer">Comprendre l’augmentation des coûts de la santé</a></template>
                 <p>
                   <em>Die Volkswirtschaft</em> · 4 September 2025 ·
                   with Carsten Colombier and Thomas Brändle
@@ -570,7 +596,7 @@
               </div>
             </article>
 
-            <article class="publication">
+            <article class="publication" data-language="en">
               <div class="year">2025</div>
               <div>
                 <h4>
@@ -582,6 +608,7 @@
                     Determinants of Healthcare Expenditure: Evidence from Switzerland between 1960–2022
                   </a>
                 </h4>
+                <template data-edition="de" data-source="Working Paper der EFV Nr. 27"><a href="https://www.efv.admin.ch/dam/de/sd-web/1xQdaIIJKa6o/faktoren-beeinflussen-gesundheitsausgaben-CH-1960-2022.pdf" target="_blank" rel="noreferrer">Welche Faktoren beeinflussen die Gesundheitsausgaben? Eine Analyse für die Schweiz von 1960 bis 2022 Benjamin Lerch Carsten Colombier Thomas Brändle</a></template>
                 <p>
                   <em>Federal Finance Administration Working Paper No. 27</em>
                   · June 2025 · with Thomas Brändle and Carsten Colombier
@@ -589,7 +616,7 @@
               </div>
             </article>
 
-            <article class="publication">
+            <article class="publication" data-language="de">
               <div class="year">2024</div>
               <div>
                 <h4>
@@ -601,6 +628,7 @@
                     Die Alterung verursacht Zusatzlasten für den Staat
                   </a>
                 </h4>
+                <template data-edition="fr" data-source="La Vie économique"><a href="https://dievolkswirtschaft.ch/fr/2024/06/le-vieillissement-de-la-population-genere-des-charges-supplementaires-pour-letat/" target="_blank" rel="noreferrer">Le vieillissement de la population génère des charges supplémentaires pour l’État</a></template>
                 <p>
                   <em>Die Volkswirtschaft</em> · 25 June 2024 ·
                   with Carsten Colombier and Thomas Brändle
@@ -608,7 +636,7 @@
               </div>
             </article>
 
-            <article class="publication">
+            <article class="publication" data-language="en">
               <div class="year">2024</div>
               <div>
                 <h4>
@@ -620,6 +648,9 @@
                     2024 Fiscal Sustainability Report: Ageing and Net-Zero Target
                   </a>
                 </h4>
+                <template data-edition="fr" data-source="Département fédéral des finances"><a href="https://www.efv.admin.ch/dam/fr/sd-web/XCtE19LC9Vun/Langfristperspektiven-2024-f.pdf" target="_blank" rel="noreferrer">Perspectives à long terme des finances publiques en Suisse, 2024: Vieillissement et neutralité climatique</a></template>
+                <template data-edition="de" data-source="Eidgenössisches Finanzdepartement"><a href="https://www.efv.admin.ch/dam/de/sd-web/XCtE19LC9Vun/Langfristperspektiven-2024-d.pdf" target="_blank" rel="noreferrer">Langfristperspektiven der öffentlichen Finanzen der Schweiz 2024: Alterung und Netto-Null-Ziel</a></template>
+                <template data-edition="it" data-source="Dipartimento federale delle finanze"><a href="https://www.efv.admin.ch/dam/it/sd-web/XCtE19LC9Vun/Langfristperspektiven-2024-i.pdf" target="_blank" rel="noreferrer">Prospettive a lungo termine per le finanze pubbliche in Svizzera 2024: Invecchiamento e neutralità climatica</a></template>
                 <p>
                   <em>Federal Department of Finance</em> · Chapter 2 ·
                   23 April 2024 · with Carsten Colombier, Thomas Brändle and Martin Baur
@@ -675,7 +706,7 @@
 
           <div class="publication-list policy-list">
 
-             <article class="publication">
+             <article class="publication" data-language="it">
               <div class="year">2026</div>
               <div>
                 <h4>
@@ -693,7 +724,7 @@
               </div>
             </article>
 
-            <article class="publication">
+            <article class="publication" data-language="en">
               <div class="year">2026</div>
               <div>
                 <h4>
@@ -712,7 +743,7 @@
               </div>
             </article>
 
-            <article class="publication">
+            <article class="publication" data-language="it">
               <div class="year">2026</div>
               <div>
                 <h4>
@@ -730,7 +761,7 @@
               </div>
             </article>
 
-            <article class="publication">
+            <article class="publication" data-language="en">
               <div class="year">2023</div>
               <div>
                 <h4>
@@ -746,7 +777,7 @@
               </div>
             </article>
 
-            <article class="publication">
+            <article class="publication" data-language="de">
               <div class="year">2022</div>
               <div>
                 <h4>
@@ -759,7 +790,7 @@
               </div>
             </article>
 
-            <article class="publication">
+            <article class="publication" data-language="en">
               <div class="year">2022</div>
               <div>
                 <h4>
@@ -778,7 +809,7 @@
               </div>
             </article>
 
-            <article class="publication">
+            <article class="publication" data-language="it">
               <div class="year">2022</div>
               <div>
                 <h4>
@@ -797,7 +828,7 @@
               </div>
             </article>
 
-            <article class="publication">
+            <article class="publication" data-language="it">
               <div class="year">2022</div>
               <div>
                 <h4>
@@ -816,7 +847,7 @@
               </div>
             </article>
 
-            <article class="publication">
+            <article class="publication" data-language="it">
               <div class="year">2021</div>
               <div>
                 <h4>
@@ -835,7 +866,7 @@
               </div>
             </article>
 
-            <article class="publication">
+            <article class="publication" data-language="de">
               <div class="year">2021</div>
               <div>
                 <h4>
@@ -847,7 +878,7 @@
               </div>
             </article>
 
-            <article class="publication">
+            <article class="publication" data-language="it">
               <div class="year">2020</div>
               <div>
                 <h4>
@@ -878,7 +909,7 @@
 
           <div class="publication-list policy-list">
 
-            <article class="publication">
+            <article class="publication" data-language="de">
               <div class="year">2025</div>
               <div>
                 <h4>
@@ -890,6 +921,7 @@
                     Deutschland lockert seine Schuldenbremse
                   </a>
                 </h4>
+                <template data-edition="fr" data-source="La Vie économique"><a href="https://dievolkswirtschaft.ch/fr/2025/08/lallemagne-desserre-son-frein-a-lendettement/" target="_blank" rel="noreferrer">L’Allemagne desserre son frein à l’endettement</a></template>
                 <p>
                   <em>Die Volkswirtschaft</em> · 5 August 2025 ·
                   with Thomas Brändle and Samuel Schmassmann
@@ -897,7 +929,7 @@
               </div>
             </article>
 
-            <article class="publication">
+            <article class="publication" data-language="it">
               <div class="year">2025</div>
               <div>
                 <h4>
@@ -916,7 +948,7 @@
               </div>
             </article>
 
-            <article class="publication">
+            <article class="publication" data-language="de">
               <div class="year">2018</div>
               <div>
                 <h4>
@@ -950,5 +982,44 @@
     </div>
   </footer>
 
+<script>
+(() => {
+  const policy = document.querySelector('#policy');
+  const bar = policy.querySelector('#policy-language');
+  const entries = [...policy.querySelectorAll('article')].map(article => {
+    const title = article.querySelector('h4');
+    const source = article.querySelector('em');
+    const original = [...title.childNodes];
+    const publisher = source?.textContent;
+    return lang => {
+      const edition = article.querySelector('template[data-edition="'+lang+'"]');
+      article.hidden = lang !== 'all' && article.dataset.language !== lang && !edition;
+      title.replaceChildren(...(edition ? [edition.content.cloneNode(true)] : original));
+      title.lang = edition ? lang : article.dataset.language;
+      if (source) source.textContent = edition?.dataset.source || publisher;
+    };
+  });
+  function filter(lang) {
+    entries.forEach(update => update(lang));
+    for (const area of policy.querySelectorAll('.policy-area'))
+      area.hidden = !area.querySelector('article:not([hidden])');
+    let first = true;
+    for (const link of policy.querySelectorAll('.section-links a')) {
+      link.hidden = policy.querySelector(link.hash).hidden;
+      if (link.previousElementSibling) link.previousElementSibling.hidden = first || link.hidden;
+      if (!link.hidden) first = false;
+    }
+    for (const button of bar.querySelectorAll('button'))
+      button.setAttribute('aria-pressed', button.value === lang);
+    const count = policy.querySelectorAll('article:not([hidden])').length;
+    bar.querySelector('output').textContent = count + ' publications';
+  }
+  bar.addEventListener('click', e => {
+    if (e.target.matches('button')) filter(e.target.value);
+  });
+  filter('all');
+  bar.hidden = false;
+})();
+</script>
 </body>
 </html>
